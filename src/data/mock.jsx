@@ -63,7 +63,7 @@ export const mockData = {
       technologies: ["Flask", "Jinja2", "Bootstrap", "Supabase"],
       githubUrl: "https://github.com/dimi-creator/RTA.git",
       demoUrl: "https://dimicreator.pythonanywhere.com",
-      featured: false,
+      featured: true,
       web: true
     },
     {
@@ -82,24 +82,41 @@ export const mockData = {
       technologies: ["HTML", "CSS", "JavaScript"],
       githubUrl: "https://github.com/dimi-creator/NOVATIC.git",
       demoUrl: "https://novatic.netlify.app",
-      featured: true
+      featured: false
     },
     {
       id: 4,
       translations: {
         fr: {
           title: "Plateforme de billetterie en ligne",
-          description: "Application web de billetterie permettant aux organisateurs de créer des événements et gérer les billets et aux utilisateurs de les acheter."
+          description: "Application web de billetterie permettant de créer des événements et vendre les billets."
         },
         en: {
           title: "Online Ticketing Platform",
-          description: "Web ticketing application allowing organizers to create events and manage tickets and users to purchase them."
+          description: "Web ticketing application allowing organizers to create events and manage tickets."
         }
       },
       image: "/billets.png",
       technologies: ["Laravel", "Blade", "Bootstrap", "Vite.js", "mySQL"],
       githubUrl: "https://github.com/dimi-creator/Tickethub.git",
       demoUrl: "https://tickethub.up.railway.app",
+      featured: true,
+      web: true
+    },
+    {
+      id: 5,
+      translations: {
+        fr: {
+          title: "Logiciel de pointage",
+          description: "Logiciel de suivi des présences et temps de travail en entreprise."
+        },
+        en: {
+          title: "Time-tracking software",
+          description: "Software for tracking attendance and working hours in a company."
+        }
+      },
+      image: "/pointage.jpeg",
+      technologies: ["Django", "HTMX", "MySQL", "ReportLab", "openpyxl"],
       featured: true,
       web: true
     }

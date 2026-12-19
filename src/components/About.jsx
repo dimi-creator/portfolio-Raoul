@@ -60,12 +60,12 @@ const About = ({ isVisible, personalData }) => {
                 {/* Stats */}
                 <div className="grid grid-cols-2 gap-6 py-6">
                   <div className="text-center p-4 bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl">
-                    <div className="text-3xl font-bold text-blue-600 mb-2">1+</div>
+                    <div className="text-3xl font-bold text-blue-600 mb-2">2+</div>
                     <div className="text-sm text-gray-600">{t("about.experience")}</div>
                   </div>
                   
                   <div className="text-center p-4 bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl">
-                    <div className="text-3xl font-bold text-purple-600 mb-2">4+</div>
+                    <div className="text-3xl font-bold text-purple-600 mb-2">6+</div>
                     <div className="text-sm text-gray-600">{t("about.projects")}</div>
                   </div>
                 </div>
