@@ -93,7 +93,7 @@ const Projects = ({ isVisible, projects }) => {
                   {/* Featured Badge */}
                   {project.featured && (
                     <div className="absolute top-3 sm:top-4 left-3 sm:left-4 bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-2 sm:px-3 py-1 rounded-full text-xs sm:text-sm font-medium">
-                      ⭐ {t('projects.featured')}
+                      ⭐ 
                     </div>
                   )}
                   
